@@ -1,8 +1,8 @@
-# Meetly — MVP планировщика встреч
+# MeeetMaxxing — MVP планировщика встреч
 
 ## Запуск
 1. Установите Docker и Docker Compose.
-2. Соберите фронтенд: `cd frontend && npm install && npm run build && cd ..`
+2. Соберите фронтенд: `cd frontend && npm install && npm run build && cd ..` //TODO
 3. Запустите: `docker compose up --build`
 4. Откройте `http://localhost`.
 
